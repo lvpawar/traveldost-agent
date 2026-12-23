@@ -1,7 +1,7 @@
-# YatraMitra travel agent on the web
+# TravelDost travel agent on the web
 
 The travel agent from the AI Agents Fundamentals class, behind a small FastAPI service with one web page in front of it. You deploy it yourself on Render.
-**YatraMitra is fictional. All travel data is synthetic (made by `travel_data.py`, seed 2026). Nothing is really booked.**
+**TravelDost is fictional. All travel data is synthetic (made by `travel_data.py`, seed 2026). Nothing is really booked.**
 
 Follow the step-by-step guide: `student/Lab-Guide_Deploy-Agent-on-Render.pdf` in the course material.
 

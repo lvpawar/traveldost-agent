@@ -49,7 +49,8 @@ MAX_PER_MINUTE = int(os.environ.get("MAX_PLANS_PER_MINUTE", 6))    # a real mode
 recent, lock = deque(), threading.Lock()
 PLANS = OrderedDict()                                              # plan_id -> what the Approve button needs. In memory: lost on restart.
 
-app = FastAPI(title="YatraMitra travel agent (fictional)")
+#app = FastAPI(title="YatraMitra travel agent (fictional)")
+app = FastAPI(title="TravelDost travel agent (fictional)")
 
 
 class TripRequest(BaseModel):
